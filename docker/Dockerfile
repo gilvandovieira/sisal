@@ -1,7 +1,7 @@
 # Runner image for the Sisal PostgreSQL feature/compatibility suite.
 # Used by docker/compose.yaml to run integration/pg_features_test.ts against a
 # PostgreSQL service. DATABASE_URL is supplied by compose at run time.
-FROM denoland/deno:2.9.1@sha256:c40ad61ed0b40cca8fda05a2bbf44f8e02485bebec8ee4820bdb4b6fff42599d
+FROM denoland/deno:2.9.6@sha256:2014dc167ece617ef7e7ba40631ac2234c59e75ce693e7cc2dc2602b3c87859d
 
 WORKDIR /app
 COPY . .
